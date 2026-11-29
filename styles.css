@@ -19,8 +19,8 @@
   --grad1: linear-gradient(135deg, #fbd9d3, #f3a99e);
   --grad2: linear-gradient(135deg, #d3e9ee, #a3ccd6);
   --grad3: linear-gradient(135deg, #fbeed3, #f2d79b);
-  --font-head: 'Figtree', sans-serif;
-  --font-body: 'Figtree', system-ui, sans-serif;
+  --font-head: 'IBM Plex Sans', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
   --radius: 20px;
   --shadow: 0 2px 16px rgba(22, 22, 26, 0.05);
   --shadow-hover: 0 12px 32px rgba(22, 22, 26, 0.08);
@@ -170,8 +170,8 @@ body.dark .theme-toggle .moon { opacity: 1; }
   width: 100%; height: 100%; border-radius: 50%; display: block; object-fit: cover;
 }
 .hero-title {
-  font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.05; margin-bottom: 22px;
-  letter-spacing: -0.03em;
+  font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 600; line-height: 1.05; margin-bottom: 22px;
+  letter-spacing: -0.02em;
 }
 .hero-subtitle {
   font-size: clamp(1.05rem, 2vw, 1.2rem); color: var(--text-dim); margin-bottom: 10px;
@@ -201,7 +201,7 @@ body.dark .theme-toggle .moon { opacity: 1; }
 .stat { display: flex; flex-direction: column; align-items: center; padding: 0 42px; }
 .stat-value { display: flex; align-items: baseline; gap: 2px; }
 .stat-num {
-  font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 700;
+  font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 600;
   line-height: 1; display: inline-block; letter-spacing: -0.02em;
 }
 .stat-suffix {
@@ -243,7 +243,7 @@ section { padding: 110px 6vw; max-width: 1200px; margin: 0 auto; position: relat
 .tag {
   color: var(--text-dim); font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem;
 }
-.section-head h2, .contact h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin-top: 10px; font-weight: 700; }
+.section-head h2, .contact h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin-top: 10px; font-weight: 600; }
 
 /* ===== About ===== */
 .about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; }
